@@ -4,16 +4,10 @@ This project is a front-end skills test for CHOU Collective.
 The task was to translate a static design (PNG + brand guide) into a fully functional, responsive homepage using HTML, CSS, and JavaScript, while keeping brand consistency and applying tasteful UX enhancements.
 
 **Live Demo**
-
-https://your-github-pages-link-here
-
-(Replace with your actual hosted link)
+https://yangv0705.github.io/chou_collective_homepage/
 
 **GitHub Repository**
-
-https://github.com/your-repo-link
-
-(Replace with your repository URL)
+https://github.com/YangV0705/chou_collective_homepage?tab=readme-ov-file 
 
 ✨ Features Implemented
 ✔ Sticky Navigation with Hover & Dropdown Menu
